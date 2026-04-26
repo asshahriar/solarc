@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --solar-page: #ececec;
+  --solar-primary: #050505;
+  --solar-secondary: #787878;
+  --solar-muted-foreground: #cacaca;
+  --solar-base: #000000;
+  --solar-black: #050505;
+  --solar-white: #ffffff;
+  --solar-accent: #01f091;
+  --solar-accent-strong: #00d77f;
+  --solar-strong: #fbfbfb;
+  --solar-strong-dark: #151515;
+  --solar-border: #dcdcdc;
+  --solar-border-dark: #2a2a2a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-onest);
+
+  --color-solar-page: var(--solar-page);
+  --color-solar-primary: var(--solar-primary);
+  --color-solar-secondary: var(--solar-secondary);
+  --color-solar-muted-foreground: var(--solar-muted-foreground);
+  --color-solar-base: var(--solar-base);
+  --color-solar-black: var(--solar-black);
+  --color-solar-white: var(--solar-white);
+  --color-solar-accent: var(--solar-accent);
+  --color-solar-accent-strong: var(--solar-accent-strong);
+  --color-solar-strong: var(--solar-strong);
+  --color-solar-strong-dark: var(--solar-strong-dark);
+  --color-solar-border: var(--solar-border);
+  --color-solar-border-dark: var(--solar-border-dark);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--solar-page);
+  color: var(--solar-primary);
+  font-family: var(--font-onest), Onest, "Onest Placeholder", sans-serif;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+a,
+button,
+input,
+textarea,
+select,
+summary {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--solar-accent);
+  outline-offset: 2px;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
